@@ -145,6 +145,29 @@ h1 em, h2 em { color: var(--gold-light); font-style: normal; }
 .experience li:last-child { border-bottom: 1px solid rgba(255,255,255,.14); }
 .experience li span { color: var(--gold); font-family: "DM Sans", sans-serif; font-size: 9px; }
 
+.tours { padding: 130px 5vw 120px; background: #f1eee5; }
+.tours .section-heading h2 em { color: var(--gold); }
+.tour-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.tour-card { overflow: hidden; background: white; border: 1px solid var(--line); }
+.tour-image { height: 250px; position: relative; }
+.tour-image img { height: 100%; }
+.tour-image::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgba(7,29,74,.45), transparent 55%); }
+.tour-image span { position: absolute; z-index: 2; left: 18px; bottom: 16px; color: white; background: var(--blue); border: 1px solid rgba(212,173,98,.7); padding: 7px 10px; font-size: 9px; text-transform: uppercase; letter-spacing: .1em; }
+.tour-copy { padding: 26px 28px 30px; }
+.tour-route { margin: 0 0 10px; color: #8b7446 !important; font-size: 9px !important; font-weight: 700; letter-spacing: .09em; }
+.tour-copy h3 { min-height: 58px; margin: 0; font-family: "Manrope", sans-serif; font-size: 24px; line-height: 1.25; }
+.tour-meta { display: flex; flex-wrap: wrap; gap: 7px; margin: 16px 0; }
+.tour-meta span { border: 1px solid var(--line); border-radius: 20px; padding: 7px 9px; color: #647089; font-size: 9px; }
+.tour-copy > p:not(.tour-route) { min-height: 88px; color: #667087; font-size: 13px; line-height: 1.65; }
+.tour-price { display: grid; grid-template-columns: 1fr auto; align-items: end; margin: 18px 0 20px; padding: 18px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.tour-price small { grid-column: 1/-1; margin-bottom: 5px; color: #8c96a7; font-size: 9px; text-transform: uppercase; letter-spacing: .12em; }
+.tour-price strong { color: var(--blue); font-family: "Manrope", sans-serif; font-size: 28px; }
+.tour-price strong em { font-family: "DM Sans", sans-serif; font-size: 10px; font-style: normal; font-weight: 400; }
+.tour-price span { color: #778196; font-size: 9px; text-align: right; }
+.tour-button { height: 54px; display: flex; align-items: center; justify-content: space-between; padding: 0 18px; background: var(--blue); color: white; font-size: 12px; font-weight: 700; }
+.tour-button span { color: var(--gold); font-size: 18px; }
+.tour-disclaimer { max-width: 900px; margin: 28px auto 0; color: #718096; text-align: center; font-size: 10px; line-height: 1.7; }
+
 .tariffs { padding: 130px 5vw 120px; background: var(--blue); color: white; }
 .tariffs .section-heading h2 em { color: var(--gold-light); }
 .tariff-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
@@ -203,6 +226,8 @@ footer p { font-size: 10px; letter-spacing: .08em; }
   .experience { grid-template-columns: 1fr; }
   .experience-image { height: 420px; }
   .experience-copy { padding: 80px 7%; }
+  .tour-grid { grid-template-columns: 1fr; }
+  .tour-copy > p:not(.tour-route) { min-height: auto; }
   .destination-grid { grid-template-columns: 1fr 1fr; }
   .destination:first-child { grid-column: 1/-1; }
   .contact { grid-template-columns: 1fr; gap: 40px; padding: 80px 7%; }

@@ -27,6 +27,16 @@ document.querySelector("#quote-button").addEventListener("click", () => {
   window.open(`https://wa.me/33670988746?text=${encodeURIComponent(message)}`, "_blank", "noopener");
 });
 
+document.querySelectorAll(".tour-button").forEach((button) => {
+  button.addEventListener("click", (event) => {
+    event.preventDefault();
+    const tour = button.dataset.tour;
+    const tripInput = document.querySelector('input[name="trip"]');
+    if (tripInput) tripInput.value = tour;
+    document.querySelector("#contact").scrollIntoView({ behavior: "smooth" });
+  });
+});
+
 document.querySelector("#contact-form").addEventListener("submit", (event) => {
   event.preventDefault();
   const form = new FormData(event.currentTarget);
