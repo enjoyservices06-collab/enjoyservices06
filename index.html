@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ENJOYSERVICES06, chauffeur privé en berline éco sur Nice, Cannes, Monaco et toute la Côte d'Azur.">
+  <title>ENJOYSERVICES06 | Chauffeur privé Côte d'Azur</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav" id="top">
+    <a class="brand" href="#top" aria-label="ENJOYSERVICES06, accueil">
+      <span class="brand-name">ENJOYSERVICES<span>06</span></span>
+      <small>CHAUFFEUR PRIVÉ · BERLINE ÉCO</small>
+    </a>
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#tarifs">Tarifs</a>
+      <a href="#destinations">Destinations</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-reserve" href="https://wa.me/33670988746" target="_blank" rel="noopener">
+      <small>Réservation 24h/24</small>
+      <strong>06 70 98 87 46</strong>
+    </a>
+    <button class="menu-button" type="button" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image" role="img" aria-label="Côte d'Azur au lever du jour"></div>
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">CHAUFFEUR PRIVÉ · CANNES · NICE · MONACO</p>
+        <h1>La Côte d'Azur,<br><em>en toute sérénité.</em></h1>
+        <p class="hero-copy">Berline éco hybride ou électrique pour vos transferts, rendez-vous professionnels et journées privées.</p>
+        <div class="hero-actions">
+          <a class="button button-gold" href="#reservation">Réserver un trajet <span>↗</span></a>
+          <a class="text-link" href="#tarifs">Voir les tarifs <span>↓</span></a>
+        </div>
+      </div>
+      <div class="hero-status">
+        <span class="status-dot"></span>
+        <p><strong>Disponible 7j/7</strong><br>Réservation 24h/24</p>
+      </div>
+    </section>
+
+    <section class="booking" id="reservation" aria-label="Demande de réservation">
+      <div class="booking-step">
+        <span>01</span>
+        <label>Départ
+          <input type="text" id="departure" placeholder="Adresse ou ville">
+        </label>
+      </div>
+      <div class="booking-step">
+        <span>02</span>
+        <label>Destination
+          <input type="text" id="destination" placeholder="Où souhaitez-vous aller ?">
+        </label>
+      </div>
+      <div class="booking-step booking-date">
+        <span>03</span>
+        <label>Date & heure
+          <input type="datetime-local" aria-label="Date et heure" id="ride-date">
+        </label>
+      </div>
+      <button class="booking-button" type="button" id="quote-button">Demander un devis <span>→</span></button>
+    </section>
+
+    <section class="services" id="services">
+      <div class="section-heading">
+        <p class="eyebrow dark">NOS SERVICES</p>
+        <h2>Votre trajet,<br><em>notre priorité.</em></h2>
+      </div>
+      <div class="service-grid">
+        <article class="service-card">
+          <div class="service-number">01</div>
+          <img src="assets/service-aeroport.jpg" alt="Transfert privé depuis l'aéroport">
+          <div class="service-copy">
+            <h3>Transferts aéroport</h3>
+            <p>Accueil pancarte offert, suivi des vols et assistance bagages depuis l'aéroport Nice Côte d'Azur.</p>
+            <a href="#tarifs">Découvrir <span>↗</span></a>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-number">02</div>
+          <img src="assets/service-disposition.jpg" alt="Mise à disposition de véhicule premium">
+          <div class="service-copy">
+            <h3>Mise à disposition</h3>
+            <p>Un chauffeur dédié pour vos journées de travail, vos rendez-vous ou vos découvertes.</p>
+            <a href="#tarifs">Découvrir <span>↗</span></a>
+          </div>
+        </article>
+        <article class="service-card">
+          <div class="service-number">03</div>
+          <img src="assets/service-traject.jpg" alt="Trajets professionnels entre villes">
+          <div class="service-copy">
+            <h3>Trajets inter-villes</h3>
+            <p>Des déplacements fluides entre Cannes, Nice, Antibes, Sophia Antipolis et Monaco.</p>
+            <a href="#tarifs">Découvrir <span>↗</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience" id="experience">
+      <div class="experience-image">
+        <img src="assets/experience-region.jpg" alt="Calanques turquoise sur la Côte d'Azur">
+      </div>
+      <div class="experience-copy">
+        <p class="eyebrow gold">L'EXPÉRIENCE 06</p>
+        <h2>Plus qu'un trajet,<br><em>une sérénité totale.</em></h2>
+        <p>Découvrez la Côte d'Azur avec une prestation ponctuelle, discrète et éco-responsable. Un chauffeur professionnel s'occupe de chaque détail.</p>
+        <ul>
+          <li><span>01</span>Ponctualité</li>
+          <li><span>02</span>Berline éco hybride ou électrique</li>
+          <li><span>03</span>Confort & discrétion</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="tariffs" id="tarifs">
+      <div class="section-heading">
+        <p class="eyebrow gold">GRILLE TARIFAIRE 2026</p>
+        <h2>Des trajets simples.<br><em>Des tarifs fixes.</em></h2>
+      </div>
+      <div class="tariff-grid">
+        <article class="tariff-card">
+          <h3>Aéroport Nice</h3>
+          <div><span>Nice Centre</span><strong>35 €</strong></div>
+          <div><span>Sophia Antipolis</span><strong>55 €</strong></div>
+          <div><span>Antibes / Juan-les-Pins</span><strong>55 €</strong></div>
+          <div><span>Cannes Centre</span><strong>75 €</strong></div>
+          <div><span>Monaco</span><strong>85 €</strong></div>
+          <div><span>Menton</span><strong>105 €</strong></div>
+        </article>
+        <article class="tariff-card">
+          <h3>Mise à disposition</h3>
+          <div><span>1 heure</span><strong>45 €</strong></div>
+          <div><span>2 heures</span><strong>85 €</strong></div>
+          <div><span>4 heures · demi-journée</span><strong>170 €</strong></div>
+          <div><span>8 heures · journée</span><strong>320 €</strong></div>
+          <div><span>Accueil pancarte</span><strong class="gold-text">Offert</strong></div>
+        </article>
+        <article class="tariff-card">
+          <h3>Entre les villes</h3>
+          <div><span>Antibes ↔ Sophia</span><strong>30 €</strong></div>
+          <div><span>Cannes ↔ Sophia</span><strong>45 €</strong></div>
+          <div><span>Nice ↔ Sophia</span><strong>65 €</strong></div>
+          <div><span>Nice ↔ Cannes</span><strong>75 €</strong></div>
+          <div><span>Cannes ↔ Monaco</span><strong>120 €</strong></div>
+        </article>
+      </div>
+      <p class="tariff-note">Tarifs TTC · TVA 10 % incluse · Péages inclus · Nuit 20h–7h et jours fériés : +10 €</p>
+    </section>
+
+    <section class="destinations" id="destinations">
+      <div class="section-heading destinations-heading">
+        <p class="eyebrow dark">NOS DESTINATIONS</p>
+        <h2>Partout sur la<br><em>Côte d'Azur.</em></h2>
+      </div>
+      <div class="destination-grid">
+        <a class="destination" href="#contact">
+          <img src="assets/nice-region.jpg" alt="Nice">
+          <span><small>06</small><b>Nice</b></span>
+        </a>
+        <a class="destination" href="#contact">
+          <img src="assets/cannes-region.jpg" alt="Cannes">
+          <span><small>06</small><b>Cannes</b></span>
+        </a>
+        <a class="destination" href="#contact">
+          <img src="assets/monaco-region.jpg" alt="Monaco">
+          <span><small>France</small><b>Monaco</b></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div>
+        <p class="eyebrow gold">RÉSERVATION 24H/24 · 7J/7</p>
+        <h2>Votre prochain trajet<br><em>commence ici.</em></h2>
+        <a class="contact-phone" href="tel:+33745410610">07 45 41 06 10</a>
+        <a class="contact-phone" href="tel:+33670988746">06 70 98 87 46</a>
+        <a class="contact-email" href="mailto:enjoyservices06@gmail.com">enjoyservices06@gmail.com</a>
+      </div>
+      <form class="contact-form" id="contact-form">
+        <label>Nom
+          <input type="text" name="name" placeholder="Votre nom" required>
+        </label>
+        <label>Téléphone
+          <input type="tel" name="phone" placeholder="+33 6 00 00 00 00" required>
+        </label>
+        <label>Votre trajet
+          <input type="text" name="trip" placeholder="Départ → destination">
+        </label>
+        <button type="submit">Être rappelé <span>→</span></button>
+        <p class="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <a class="footer-brand" href="#top">
+      <strong>ENJOYSERVICES<span>06</span></strong>
+      <small>CHAUFFEUR PRIVÉ · BERLINE ÉCO · CANNES</small>
+    </a>
+    <p>Nice · Cannes · Monaco · Alpes-Maritimes</p>
+    <p>© 2026 ENJOYSERVICES06</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
