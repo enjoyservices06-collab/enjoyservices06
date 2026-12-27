@@ -1,7 +1,7 @@
 const menuButton = document.querySelector(".menu-button");
 const navLinks = document.querySelector(".nav-links");
 
-menuButton.addEventListener("click", () => {
+menuButton?.addEventListener("click", () => {
   const open = navLinks.classList.toggle("open");
   menuButton.setAttribute("aria-expanded", String(open));
 });
@@ -9,11 +9,11 @@ menuButton.addEventListener("click", () => {
 document.querySelectorAll(".nav-links a").forEach((link) => {
   link.addEventListener("click", () => {
     navLinks.classList.remove("open");
-    menuButton.setAttribute("aria-expanded", "false");
+    menuButton?.setAttribute("aria-expanded", "false");
   });
 });
 
-document.querySelector("#quote-button").addEventListener("click", () => {
+document.querySelector("#quote-button")?.addEventListener("click", () => {
   const departure = document.querySelector("#departure").value.trim();
   const destination = document.querySelector("#destination").value.trim();
   const date = document.querySelector("#ride-date").value;
